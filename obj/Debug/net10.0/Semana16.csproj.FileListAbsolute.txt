@@ -1,0 +1,14 @@
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\bin\Debug\net10.0\Semana16.exe
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\bin\Debug\net10.0\Semana16.deps.json
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\bin\Debug\net10.0\Semana16.runtimeconfig.json
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\bin\Debug\net10.0\Semana16.dll
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\bin\Debug\net10.0\Semana16.pdb
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\obj\Debug\net10.0\Semana16.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\obj\Debug\net10.0\Semana16.AssemblyInfoInputs.cache
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\obj\Debug\net10.0\Semana16.AssemblyInfo.cs
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\obj\Debug\net10.0\Semana16.csproj.CoreCompileInputs.cache
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\obj\Debug\net10.0\Semana16.dll
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\obj\Debug\net10.0\refint\Semana16.dll
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\obj\Debug\net10.0\Semana16.pdb
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\obj\Debug\net10.0\Semana16.genruntimeconfig.cache
+C:\Users\Hospital del PC\Documents\Proyecto\Estructura de datos\Semana16\obj\Debug\net10.0\ref\Semana16.dll
